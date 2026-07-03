@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* Contenedor del Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #f0f0f0; /* Línea sutil opcional inferior */
+    width: 100%;
+}
+
+/* Estilos del área del Logo */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-box {
+    background-color: #e52421; /* El rojo característico de la imagen */
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2px;
+}
+
+.brand-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 2px;
+    color: #000000;
+}
+
+/* Estilos del Menú de Navegación */
+.nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    font-family: 'Cinzel', serif; /* Tipografía estilo Serif elegante como la imagen */
+    text-decoration: none;
+    color: #8e8e8e; /* Gris suave de los textos */
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #333333;
+}
+
+/* Estilos de los botones de Idioma */
+.lang-selector {
+    display: flex;
+    gap: 8px;
+}
+
+.lang-btn {
+    font-family: 'Cinzel', serif;
+    background-color: #8a8a8a; /* Gris de los recuadros de idioma */
+    color: #ffffff;
+    border: none;
+    width: 40px;
+    height: 45px;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.lang-btn:hover {
+    background-color: #6e6e6e;
+}

@@ -1,0 +1,31 @@
+.centered-wrapper {
+    display: grid;
+    place-items: center;
+    min-height: 80px;
+    background-color: #f5f4f0;
+    padding: 20px;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+
+.centered-box {
+    background-color: #eae7e1;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 2px;
+    box-sizing: border-box;
+}
+
+.box-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+}
+
+.box-text {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #6a6a6a;
+    font-weight: 400;
+}

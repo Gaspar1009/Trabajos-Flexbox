@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado Principal -->
+    <header class="main-header">
+        <h1>Mi Página Flexbox</h1>
+        <p>Bienvenido a las páginas flexibles.</p>
+    </header>
+
+    <!-- Barra de Navegación -->
+    <nav class="navbar">
+        <div class="nav-links-left">
+            <a href="#">Inicio</a>
+            <a href="#">Quiénes somos</a>
+            <a href="#">Servicios</a>
+            <a href="#">Blog</a>
+            <a href="#">Contacto</a>
+        </div>
+        <div class="nav-links-right">
+            <a href="#">English</a>
+            <a href="#">Euskera</a>
+        </div>
+    </nav>
+
+    <!-- Contenedor Principal (Dos columnas usando Flexbox) -->
+    <div class="main-container">
+        
+        <!-- Columna Izquierda: Sidebar -->
+        <aside class="sidebar">
+            <h2>El señor Aside</h2>
+            <div class="placeholder-box box-400x400">400 x 400</div>
+            
+            <p class="sidebar-text">Ut enim ad minim veniam, quis nostrud exercitation ullamco...</p>
+            
+            <h3>Algunos banners</h3>
+            <p class="sidebar-text">Lorem ipsum dolor sit amet.</p>
+            
+            <div class="placeholder-box box-400x200">400 x 200</div>
+            <div class="placeholder-box box-400x200">400 x 200</div>
+            <div class="placeholder-box box-400x200">400 x 200</div>
+        </aside>
+
+        <!-- Columna Derecha: Contenido Principal -->
+        <main class="content-area">
+            
+            <!-- Artículo 1 -->
+            <article class="post">
+                <h2>Título del artículo del día</h2>
+                <span class="post-date">El día que aprendí Flexbox, 18/01/2019</span>
+                <div class="placeholder-box box-668x200">
+                    668 x 200
+                    <span class="watermark">Powered by HTML.COM</span>
+                </div>
+                <p class="post-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <p class="post-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </article>
+
+            <hr class="separator">
+
+            <!-- Artículo 2 -->
+            <article class="post">
+                <h2>Otro post de hace semanas</h2>
+                <span class="post-date">El día que aprendí Flexbox, 18/01/2019</span>
+                <div class="placeholder-box box-668x200">
+                    668 x 200
+                    <span class="watermark">Powered by HTML.COM</span>
+                </div>
+                <p class="post-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <p class="post-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </article>
+
+        </main>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer class="main-footer">
+        Footer
+    </footer>
+
+</body>
+</html>

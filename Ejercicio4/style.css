@@ -1,0 +1,43 @@
+.grid-section {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 100%;
+    max-width: 900px;
+}
+
+
+.grid-card {
+    background-color: #cccccc;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.08),
+                0px 4px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* Texto interno sutil */
+.card-text {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #666666;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 600px;
+    }
+}
